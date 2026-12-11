@@ -17,4 +17,8 @@ La ricognizione iniziale ha rilevato due servizi esposti sulla macchina `10.129.
 
 Il servizio HTTP restituisce un codice di stato 301 con reindirizzamento verso `http://2million.htb/`.
 
-Tra le 1000 porte TCP esaminate, le restanti 998 risultano chiuse. Il dominio indicato nel reindirizzamento non è stato ancora verificato e non sono state accertate vulnerabilità.
+Tra le 1000 porte TCP esaminate, le restanti 998 risultano chiuse. In questa fase non erano ancora state accertate vulnerabilità.
+
+### Risoluzione del nome host
+
+In seguito al reindirizzamento HTTP è stata configurata la risoluzione locale del dominio `2million.htb` attraverso il file `/etc/hosts`. L'applicazione web è risultata raggiungibile tramite il nome host, senza ricorrere a un server DNS esterno.
