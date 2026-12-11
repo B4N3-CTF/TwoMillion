@@ -15,9 +15,9 @@ La ricognizione iniziale ha rilevato due servizi esposti sulla macchina `10.129.
 | 22 | TCP | SSH | OpenSSH 8.9p1 Ubuntu 3ubuntu0.1 |
 | 80 | TCP | HTTP | nginx |
 
-Il servizio HTTP restituisce un codice di stato 301 con reindirizzamento verso `http://2million.htb/`.
-
 Tra le 1000 porte TCP esaminate, le restanti 998 risultano chiuse. In questa fase non erano ancora state accertate vulnerabilità.
+
+Il servizio HTTP restituisce un codice di stato 301 con reindirizzamento verso `http://2million.htb/`.
 
 ### Risoluzione del nome host
 
