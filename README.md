@@ -22,3 +22,11 @@ Tra le 1000 porte TCP esaminate, le restanti 998 risultano chiuse. In questa fas
 ### Risoluzione del nome host
 
 In seguito al reindirizzamento HTTP è stata configurata la risoluzione locale del dominio `2million.htb` attraverso il file `/etc/hosts`. L'applicazione web è risultata raggiungibile tramite il nome host, senza ricorrere a un server DNS esterno.
+
+### Prima interazione con l'applicazione web
+
+Una volta configurata la risoluzione locale del dominio, è stata visualizzata la pagina iniziale di `2million.htb` tramite browser. L'interfaccia riprende la veste grafica di Hack The Box.
+
+![Homepage di 2million.htb](images/homepage-landing.png)
+
+*Pagina iniziale dell'applicazione web.*
