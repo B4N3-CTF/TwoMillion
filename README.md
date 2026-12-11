@@ -21,7 +21,13 @@ Il servizio HTTP restituisce un codice di stato 301 con reindirizzamento verso `
 
 ### Risoluzione del nome host
 
-In seguito al reindirizzamento HTTP è stata configurata la risoluzione locale del dominio `2million.htb` attraverso il file `/etc/hosts`. L'applicazione web è risultata raggiungibile tramite il nome host, senza ricorrere a un server DNS esterno.
+In seguito al reindirizzamento HTTP verso `2million.htb`, è stato necessario configurare la risoluzione locale del dominio attraverso il file `/etc/hosts`.
+
+Questo file permette di associare manualmente un nome host a un indirizzo IP. Inserendo l'associazione tra `2million.htb` e l'indirizzo della macchina target, il sistema operativo può risolvere il dominio localmente senza interrogare un server DNS esterno.
+
+Il browser può quindi stabilire una connessione con il server web e trasmettere il nome del dominio nell'intestazione HTTP `Host`. Tale intestazione consente a nginx di identificare il sito richiesto, nel caso in cui siano configurati più virtual host sullo stesso indirizzo IP. La presenza di più virtual host sulla macchina non è stata verificata.
+
+La modifica ha permesso di raggiungere correttamente la pagina iniziale dell'applicazione.
 
 ### Prima interazione con l'applicazione web
 
